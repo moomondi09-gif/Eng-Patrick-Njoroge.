@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Patrick Njoroge — Construction Engineer</title>
+  <meta name="description" content="Portfolio website for Patrick Njoroge — Chartered Construction Engineer with 15+ years experience in structural design, site management and project delivery." />
+
+  <style>
+    :root{
+      --bg:#0f1724; --card:#0b1220; --muted:#9aa6b2; --accent:#f97316; --glass: rgba(255,255,255,0.04);
+      --max-w:1100px; --radius:14px; --accent-2:#ffb86b;
+      --sans: Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0; font-family:var(--sans); background:linear-gradient(180deg,#071025 0%, #071826 60%); color:#eef2f6; -webkit-font-smoothing:antialiased;
+      line-height:1.45; padding:24px; display:flex; justify-content:center;
+    }
+
+    .site-wrap{width:100%;max-width:var(--max-w)}
+    header{display:flex;align-items:center;justify-content:space-between;margin-bottom:28px}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{
+      width:56px;height:56px;border-radius:10px;background:linear-gradient(135deg,var(--accent),var(--accent-2));display:flex;align-items:center;justify-content:center;font-weight:700;color:#0b1220;font-size:18px;box-shadow:0 6px 18px rgba(249,115,22,0.14)
+    }
+    nav{display:flex;gap:16px}
+    nav a{color:var(--muted);text-decoration:none;padding:8px 12px;border-radius:8px}
+    nav a:hover{color:var(--accent);background:var(--glass)}
+    .cta{background:linear-gradient(90deg,var(--accent),var(--accent-2));color:#071122;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:600}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;margin-bottom:32px}
+    .hero-card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.015));padding:28px;border-radius:var(--radius);box-shadow:0 8px 30px rgba(2,6,23,0.6)}
+    .headline{font-size:28px;margin:0 0 10px}
+    .sub{color:var(--muted);margin:0 0 18px}
+    .stats{display:flex;gap:18px;margin-top:10px}
+    .stat{background:rgba(255,255,255,0.02);padding:12px;border-radius:12px;text-align:center;min-width:110px}
+    .stat b{display:block;font-size:20px}
+
+    /* Quick profile card */
+    .profile-card{background:linear-gradient(180deg,#081225 0%, #071428 100%);border-radius:var(--radius);padding:22px}
+    .profile-photo{width:50%;height:360px;border-radius:10px;background-size:cover;background-position:center;display:block;margin-bottom:14px}
+    .profile-name{font-size:20px;margin:0}
+    .profile-role{color:var(--muted);margin:6px 0 14px}
+    .skills{display:flex;flex-wrap:wrap;gap:8px}
+    .pill{background:rgba(255,255,255,0.03);padding:8px 10px;border-radius:999px;color:var(--muted);font-weight:600;font-size:13px}
+
+    /* Sections */
+    section{margin-bottom:28px}
+    .section-header{display:flex;justify-content:space-between;align-items:end;margin-bottom:12px}
+    .section-header h2{margin:0}
+    .projects-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+
+    .project{background:var(--card);border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:10px}
+    .project .thumb{height:500px;border-radius:10px;background:#081523;background-size:cover;background-position:center}
+    .project h3{margin:0;font-size:16px}
+    .project p{color:var(--muted);margin:0;font-size:13px}
+    .project .meta{display:flex;justify-content:space-between;align-items:center;margin-top:8px}
+    .btn-sm{padding:8px 10px;border-radius:8px;background:rgba(255,255,255,0.02);text-decoration:none;color:var(--muted);font-weight:600}
+    .btn-sm:hover{background:var(--glass);color:var(--accent)}
+
+    /* Timeline */
+    .timeline{border-left:2px solid rgba(255,255,255,0.04);padding-left:18px}
+    .t-item{margin-bottom:18px}
+    .t-item time{display:block;color:var(--muted);font-size:13px}
+
+    /* Contact */
+    .contact-grid{display:grid;grid-template-columns:1fr 360px;gap:18px}
+    form input, form textarea{width:100%;padding:12px;border-radius:10px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit}
+    form label{display:block;margin-bottom:6px;color:var(--muted);font-size:13px}
+    .submit{background:linear-gradient(90deg,var(--accent),var(--accent-2));border:none;padding:12px 14px;border-radius:10px;color:#071122;font-weight:700;cursor:pointer}
+
+    footer{color:var(--muted);text-align:center;padding:18px 0}
+
+    @media (max-width:980px){
+      .hero{grid-template-columns:1fr;}
+      .projects-grid{grid-template-columns:repeat(2,1fr)}
+      .contact-grid{grid-template-columns:1fr}
+    }
+    @media (max-width:620px){
+      .projects-grid{grid-template-columns:1fr}
+      nav{display:none}
+      .logo{width:48px;height:48px}
+    }
+  </style>
+</head>
+<body>
+  <div class="site-wrap">
+    <header>
+      <div class="brand">
+        <div class="logo">PN</div>
+        <div>
+          <div style="font-weight:700">Patrick Njoroge</div>
+          <div style="font-size:13px;color:var(--muted)">Construction Engineer • Structural Design • Project Management</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact" class="cta">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-card">
+          <h1 class="headline">Patrick Njoroge — Chartered Construction Engineer</h1>
+          <p class="sub">Over 15 years delivering civil and structural engineering projects across residential, commercial and infrastructure sectors. Specialised in reinforced concrete design, site supervision and contract administration.</p>
+
+          <div class="stats">
+            <div class="stat"><b>15+</b><span style="color:var(--muted);font-size:13px">Years Experience</span></div>
+            <div class="stat"><b>120+</b><span style="color:var(--muted);font-size:13px">Projects Delivered</span></div>
+            <div class="stat"><b>20M+</b><span style="color:var(--muted);font-size:13px">Project Value (KES)</span></div>
+          </div>
+
+          <div style="margin-top:18px;display:flex;gap:10px">
+            <a class="cta" href="#contact">Hire / Contact</a>
+            <a class="btn-sm" href="#projects">View Work</a>
+          </div>
+        </div>
+
+        <aside class="profile-card">
+          <!-- Replace the background-image url below with the client's portrait in /images/profile.jpg -->
+          <div class="profile-photo" style="background-image:url('/images/profile.jpg');"></div>
+          <h3 class="profile-name">Patrick Njoroge</h3>
+          <div class="profile-role">Construction Engineer • Chartered • MICE</div>
+
+          <p style="color:var(--muted);font-size:14px">Registered engineer with deep experience in structural calculations, site coordination, and multidisciplinary team leadership. Proven track record of delivering projects on time and within budget while maintaining safety and quality standards.</p>
+
+          <div style="margin-top:12px"> 
+            <div style="font-size:13px;color:var(--muted);margin-bottom:8px">Core skills</div>
+            <div class="skills">
+              <span class="pill">Structural Design</span>
+              <span class="pill">Site Management</span>
+              <span class="pill">Contract Admin</span>
+              <span class="pill">AutoCAD & Revit</span>
+              <span class="pill">Quantity Surveying</span>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <section id="about">
+        <div class="section-header">
+          <h2>About</h2>
+          <div style="color:var(--muted);font-size:13px">Detailed professional summary</div>
+        </div>
+        <div class="hero-card">
+          <p style="margin-top:0;color:var(--muted)">Patrick Njoroge is a Chartered Construction Engineer with over fifteen (15) years of progressive experience in structural engineering and site leadership across Kenya and East Africa. Patrick has successfully led multidisciplinary teams to deliver residential towers, commercial fit-outs, roads and utility infrastructure. He combines hands-on site experience with rigorous technical design skills — specialising in reinforced concrete, structural analysis, and construction supervision.</p>
+
+          <p style="color:var(--muted)"><strong>Approach:</strong> Patrick emphasises safety, value engineering, and constructability during design to minimise rework on site. He is adept at preparing design reports, technical specifications, tender documents and performing contract administration to support transparent procurement and delivery.</p>
+        </div>
+      </section>
+
+      <section id="projects">
+        <div class="section-header">
+          <h2>Selected Projects</h2>
+          <div style="color:var(--muted);font-size:13px">Residential, commercial & infrastructure highlights</div>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project cards: replace image URLs and text with real project data. -->
+          <article class="project">
+            <div class="thumb" style="background-image:url('/images/project-1.jpg')"></div>
+            <h3>Jomoko 3 story building — Structural Design</h3>
+            <p>Complete structural design for a 6-storey residential block including foundations and slab optimisation.</p>
+            <div class="meta"><span class="btn-sm">Reinforced Concrete</span><a class="btn-sm" href="#">Case study</a></div>
+          </article>
+
+          <article class="project">
+            <div class="thumb" style="background-image:url('/images/project-2.jpg')"></div>
+            <h3>Green Mall Fit-out — Project Management</h3>
+            <p>Lead site manager for commercial fit-out and services coordination across three floors.</p>
+            <div class="meta"><span class="btn-sm">Site Supervision</span><a class="btn-sm" href="#">Case study</a></div>
+          </article>
+
+          <article class="project">
+            <div class="thumb" style="background-image:url('/images/project-3.jpg')"></div>
+            <h3>Classrooms construction — Project Management</h3>
+            <p>Oversaw the construction of 12 classrooms including site management and contractor coordination.</p>
+            <div class="meta"><span class="btn-sm"></span><a class="btn-sm" href="#">Case study</a></div>
+          </article>
+          <article class="project">
+            <div class="thumb" style="background-image:url('/images/project-4.jpg')"></div>
+            <h3>Riverside Apartments — Structural Design</h3>
+            <p>Construction of 5 story building with 12 residential units and parking.</p>
+            <div class="meta"><span class="btn-sm">On-going</span><a class="btn-sm" href="#">Case study</a></div>
+
+        </div>
+      </section>
+
+      <section id="experience">
+        <div class="section-header">
+          <h2>Experience</h2>
+          <div style="color:var(--muted);font-size:13px">Selected career milestones</div>
+        </div>
+        <div class="hero-card timeline">
+          <div class="t-item">
+            <h4 style="margin:0">Senior Engineer — Prexta Engineering Ltd</h4>
+            <time>2018 — Present</time>
+            <p style="color:var(--muted);margin:6px 0 0">Led structural design, tender documentation and site coordination for multiple high-value projects.</p>
+          </div>
+
+          <div class="t-item">
+            <h4 style="margin:0">Site Engineer — BuildRight Contractors</h4>
+            <time>2013 — 2018</time>
+            <p style="color:var(--muted);margin:6px 0 0">Managed day-to-day site activities, subcontractor supervision and quality assurance.</p>
+          </div>
+
+          <div class="t-item">
+            <h4 style="margin:0">Graduate Engineer — CityWorks</h4>
+            <time>2010 — 2013</time>
+            <p style="color:var(--muted);margin:6px 0 0">Assisted with design calculations, quantity estimation and drawing preparation.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact">
+        <div class="section-header">
+          <h2>Contact</h2>
+          <div style="color:var(--muted);font-size:13px">Get in touch for consultations or proposals</div>
+        </div>
+
+        <div class="contact-grid">
+          <div class="hero-card">
+            <form id="contactForm" onsubmit="return handleSubmit(event)">
+              <label for="name">Your name</label>
+              <input id="name" required />
+
+              <label for="email">Email</label>
+              <input id="email" type="email" type="validation" />
+
+              <label for="message">Message</label>
+              <textarea id="message" rows="6" required></textarea>
+
+              <div style="margin-top:12px;text-align:right">
+                <button type="submit" class="submit">Send message</button>
+              </div>
+            </form>
+          </div>
+
+          <aside class="profile-card">
+            <h3 style="margin-top:0">Quick contact</h3>
+            <p style="color:var(--muted);margin-bottom:10px">Email: <a href="mailto:patrick@example.com" style="color:var(--accent)">patrick.j.3748@gmail.com</a></p>
+            <p style="color:var(--muted);margin-bottom:10px">Phone: <a href="tel:+254700000000" style="color:var(--accent)">+254 746363909</a></p>
+            <div style="color:var(--muted);font-size:13px">Based in Nairobi, Kenya — available for local & regional projects.</div>
+          </aside>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      <div>© <span id="year"></span> Patrick Njoroge — Construction Engineer • All rights reserved</div>
+    </footer>
+  </div>
+
+  <script>
+    // small UI helpers
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Smooth scroll for internal links
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', e=>{
+        const href = a.getAttribute('href');
+        if(href.length>1){
+          e.preventDefault();
+          document.querySelector(href).scrollIntoView({behavior:'smooth',block:'start'});
+        }
+      })
+    })
+
+    // Simple contact form handler - client-side only
+    function handleSubmit(e){
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const msg = document.getElementById('message').value.trim();
+      if(!name||!email||!msg){ alert('Please complete all fields.'); return false }
+
+      // Default action: open user's email app (mailto). Replace with real endpoint as needed.
+      const subject = encodeURIComponent('Website enquiry from '+name);
+      const body = encodeURIComponent(msg + '\n\n---\nFrom: '+name+' ('+email+')');
+      window.location.href = `mailto:patrick@example.com?subject=${subject}&body=${body}`;
+      return false;
+    }
+  </script>
+</body>
+</html>
